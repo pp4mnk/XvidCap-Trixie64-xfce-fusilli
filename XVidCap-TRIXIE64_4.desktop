@@ -1,0 +1,12 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=XVidCap — Trixie64 v1.4
+Comment=Screen recorder — PP4MNK
+Exec=/opt/XVidCap-TRIXIE64_4/LAUNCH
+TryExec=/opt/XVidCap-TRIXIE64_4/LAUNCH
+Icon=/opt/XVidCap-TRIXIE64_4/DATA/xvidcap.png
+Path=/opt/XVidCap-TRIXIE64_4
+Terminal=false
+StartupNotify=false
+Categories=AudioVideo;Video;
